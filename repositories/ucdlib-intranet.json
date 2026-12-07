@@ -14,7 +14,7 @@
   "builds" : {
     "v1.6.12" : {
       "ucdlib-theme-wp" : "v4.6.0",
-      "gmail-wp-pipeline" : "v1.0.0",
+      "gmail-wp-pipeline" : "v1.0.1",
       "secret.itis-backup-reader-key" : "latest"
     },
     "main" : {

@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/UCDavisLibrary/gmail-wp-pipeline.git",
   "builds" : {
-    "v1.0.0" : {},
+    "v1.0.1" : {},
     "dev" : {}
   }
 }
