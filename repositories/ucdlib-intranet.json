@@ -1,5 +1,6 @@
 {
   "repository": "https://github.com/UCDavisLibrary/ucdlib-intranet.git",
+  "cicd": false,
 
   "dependencies": {
     "ucdlib-theme-wp": "https://github.com/UCDavisLibrary/ucdlib-theme-wp",

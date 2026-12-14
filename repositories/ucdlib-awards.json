@@ -1,5 +1,6 @@
 {
   "repository": "https://github.com/UCDavisLibrary/ucdlib-awards.git",
+  "cicd": false,
 
   "secrets" : [{
     "project" : "digital-ucdavis-edu",
