@@ -1,6 +1,5 @@
 {
   "repository": "https://github.com/UCDavisLibrary/main-wp-website",
-  "cicd": false,
 
   "dependencies": {
     "ucdlib-wp-plugins": "https://github.com/UCDavisLibrary/ucdlib-wp-plugins",
@@ -13,7 +12,7 @@
   }],
 
   "builds" : {
-    "v4.8.13" : {
+    "v4.8.14" : {
       "ucdlib-wp-plugins" : "v4.7.1",
       "ucdlib-theme-wp" : "v4.6.0",
       "secret.main-website-content-reader-key" : "latest"
