@@ -1,6 +1,5 @@
 {
   "repository": "https://github.com/UCDavisLibrary/ucdlib-awards.git",
-  "cicd": false,
 
   "secrets" : [{
     "project" : "digital-ucdavis-edu",
@@ -8,7 +7,7 @@
   }],
 
   "builds" : {
-    "v1.8.13" : {
+    "v1.8.14" : {
       "secret.itis-backup-reader-key" : "latest"
     },
     "main" : {
