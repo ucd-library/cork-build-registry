@@ -1,6 +1,7 @@
 {
   "repository": "https://github.com/ucd-library/caskfs",
   "builds": {
+    "0.6.0": {},
     "0.5.3": {},
     "main": {},
     "0.5.2": {},
