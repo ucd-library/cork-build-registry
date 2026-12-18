@@ -1,9 +1,7 @@
 {
   "repository": "https://github.com/ucd-library/dc-showcase",
-
-  "dependencies": {},
-
   "builds": {
-    "main" : {}
+    "0.0.1": {},
+    "main": {}
   }
 }
