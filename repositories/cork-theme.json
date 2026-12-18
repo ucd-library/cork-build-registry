@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/ucd-library/cork-theme",
+
+  "dependencies": {},
+
+  "secrets" : [{
+    "project" : "digital-ucdavis-edu",
+    "name" : "cork-theme-service-account-key"
+  }],
+
+  "builds": {
+    "main" : {
+      "secret.cork-theme-service-account-key" : "latest"
+    }
+  }
+}
